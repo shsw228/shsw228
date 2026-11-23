@@ -37,13 +37,18 @@ Writing about Swift, SwiftUI, and iOS.
     <th align="left">Links</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/shsw228/dotfiles"><b>dotfiles</b></a><br><sub>Shell · 2026-11</sub></td>
-    <td></td>
+    <td>🔒 <b>Transom</b><br><sub>2026-11</sub></td>
+    <td>Jellyfin client for tvOS with mode-based remote controls</td>
     <td></td>
   </tr>
   <tr>
     <td>🔒 <b>Mullion</b><br><sub>Swift · 2026-11</sub></td>
     <td>Open-source display manager for macOS (BetterDisplay alternative)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shsw228/dotfiles"><b>dotfiles</b></a><br><sub>Shell · 2026-11</sub></td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -56,14 +61,9 @@ Writing about Swift, SwiftUI, and iOS.
     <td></td>
     <td></td>
   </tr>
-  <tr>
-    <td>🔒 <b>kadode</b><br><sub>Swift · 2026-10</sub></td>
-    <td></td>
-    <td></td>
-  </tr>
 </table>
 
-![Checked](https://img.shields.io/badge/Checked-2026--11--16_%28JST%29-informational?style=flat)
+![Checked](https://img.shields.io/badge/Checked-2026--11--23_%28JST%29-informational?style=flat)
 <!-- RECENT:END -->
 
 ### 🔗 Links
