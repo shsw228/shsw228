@@ -37,6 +37,16 @@ Writing about Swift, SwiftUI, and iOS.
     <th align="left">Links</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/shsw228/shsw228.github.io"><b>shsw228.github.io</b></a><br><sub>HTML · 2026-12</sub></td>
+    <td>shsw228.github.io の直下（robots.txt・llms.txt・/hume.com/ への転送）</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>🔒 <b>Plinth</b><br><sub>2026-12</sub></td>
+    <td>立ち専コン環境シミュレーター</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>🔒 <b>Transom</b><br><sub>Swift · 2026-11</sub></td>
     <td>Jellyfin client for tvOS with mode-based remote controls</td>
     <td></td>
@@ -51,19 +61,9 @@ Writing about Swift, SwiftUI, and iOS.
     <td></td>
     <td></td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/shsw228/d-tweaks"><b>d-tweaks</b></a><br><sub>HTML · 2026-10</sub></td>
-    <td>Unofficial Chrome extension that rebuilds the PC web UI of dアニメストア: full-width grids, in-page playback, and nicovideo comments. Rust → WebAssembly.</td>
-    <td><a href="https://chromewebstore.google.com/detail/boeaadajligfefejmldlaaldmbodffoa">🌐 Website</a></td>
-  </tr>
-  <tr>
-    <td>🔒 <b>Life</b><br><sub>HTML · 2026-10</sub></td>
-    <td></td>
-    <td></td>
-  </tr>
 </table>
 
-![Checked](https://img.shields.io/badge/Checked-2026--12--07_%28JST%29-informational?style=flat)
+![Checked](https://img.shields.io/badge/Checked-2026--12--14_%28JST%29-informational?style=flat)
 <!-- RECENT:END -->
 
 ### 🔗 Links
